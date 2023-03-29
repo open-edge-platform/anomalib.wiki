@@ -45,4 +45,3 @@ To run the notebooks, click on Notebooks and refresh your Files: <br>
 <img width="546" alt="azure3a" src="https://user-images.githubusercontent.com/15709723/117580814-a725c300-b0ae-11eb-93bf-007779c26075.png">
 
 Note: Please also make sure you are using the 'anomalib_env' environment (not Python 3). That's all :) Happy coding. 
-![image](https://user-images.githubusercontent.com/1720147/162269003-7937b47c-484f-416c-97c7-bb869376ff68.png)
