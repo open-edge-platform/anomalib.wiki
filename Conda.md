@@ -33,7 +33,7 @@ python -m pip install --upgrade pip
 pip install .[full]
 ```
 
-### Step 5 (conda): Add the OpenVINO library to your PATH
+### Step 5 [OPTIONAL] : Add the OpenVINO library to your PATH
 
 > This step is only for Windows. Skip this step for macOS and Linux.
 
@@ -45,14 +45,4 @@ Note that at the moment you need to run this command again if you open a new Ana
 
 ```bash
 set PATH=C:\Users\<username>\Miniconda3\envs\anomalib_env\Lib\site-packages\openvino\libs;%PATH%                           
-```
-
-### Step 6 (conda): Launch the Notebooks!
-
-```bash
-# To launch a single notebook
-jupyter notebook <notebook_filename>
-
-# To launch all notebooks in Jupyter Lab
-jupyter lab notebooks
 ```
